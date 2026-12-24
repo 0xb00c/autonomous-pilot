@@ -1,7 +1,7 @@
 # Autonomous Pilot — Freeware Edition
 
 **Gate-to-gate autonomous flight for Microsoft Flight Simulator 2024.**
-Built by [rird.ai](https://rird.ai) · Freeware · Closed-source · No Python, no Node.js, no installer, no API key required.
+Built by [rird.ai/autonomouspilot](https://rird.ai/autonomouspilot) · Freeware · Closed-source · No Python, no Node.js, no installer, no API key required.
 
 ![Autonomous Pilot panel](screenshot.png)
 
@@ -29,7 +29,7 @@ Get the latest release:
 
 **https://github.com/0xb00c/autonomous-pilot/releases/latest**
 
-File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (~88 MB)
+File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (87.78 MB) · SHA-256: `883558d5bee4ce026f389cf6f61e25eb53ba114ed2692d4b49cf761317c40e6d` · Updated: `2026-12-24 14:23 UTC`
 
 ### Quick start
 
