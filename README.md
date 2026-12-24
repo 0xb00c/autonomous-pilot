@@ -16,6 +16,13 @@ Autonomous Pilot connects to MSFS 2024 over SimConnect, reads live aircraft stat
 - **Hand-off at any time:** press *Take controls* to fly manually, *Resume Autonomous* to hand control back
 - **Safe failure:** unsupported aircraft displays "Cannot fly" instead of guessing
 
+## How it works
+
+- **Energy (TECS):** throttle manages total energy; pitch trades it between speed and altitude.
+- **Control laws (PID, gain-scheduled):** vertical speed, glideslope, centerline, flare, rollout.
+- **State machines:** step through each phase of flight.
+- **Guards:** flight envelope, altitude floor and terrain limits.
+
 ## Download
 
 Get the latest release:
