@@ -29,7 +29,7 @@ Get the latest release:
 
 **https://github.com/0xb00c/autonomous-pilot/releases/latest**
 
-File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (87.82 MB) · SHA-256: `ae9eb51248e1cc83e63a731d8683cfca390447636fcc0897bbb93d260f1bb409` · Updated: `2026-12-24 14:57 UTC` · SHA-256: `ae9eb51248e1cc83e63a731d8683cfca390447636fcc0897bbb93d260f1bb409` · Updated: `2026-12-24 14:57 UTC`
+File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (87.83 MB) · SHA-256: `600385b981fafdb34ef8bc1d04819e0ec6983d5f94902fb852ac88c8c7efdb9e` · Updated: `2026-12-24 15:22 UTC` · SHA-256: `600385b981fafdb34ef8bc1d04819e0ec6983d5f94902fb852ac88c8c7efdb9e` · Updated: `2026-12-24 15:22 UTC` · SHA-256: `600385b981fafdb34ef8bc1d04819e0ec6983d5f94902fb852ac88c8c7efdb9e` · Updated: `2026-12-24 15:22 UTC`
 
 ### Quick start
 
