@@ -1,0 +1,52 @@
+RIRD.AI -- AUTONOMOUS PILOT (FREEWARE EDITION)
+https://rird.ai
+END-USER LICENSE AGREEMENT (EULA)
+Version 1.0 -- Proprietary Closed-Source Freeware
+
+IMPORTANT -- READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
+
+This End-User License Agreement ("Agreement") is a legal agreement between you
+("User") and Rird.Ai (https://rird.ai, "Licensor") governing your use of the
+Autonomous Pilot Freeware software package, compiled binaries, encrypted
+flight-control assets, models, and documentation (collectively, the "Software").
+
+1. LICENSE GRANT (PERSONAL NON-COMMERCIAL SIMULATION USE ONLY)
+   Licensor grants you a limited, revocable, non-exclusive, non-transferable,
+   royalty-free license to install and run the Software solely for personal,
+   non-commercial entertainment use with Microsoft Flight Simulator ("MSFS").
+   THIS SOFTWARE IS CLOSED-SOURCE PROPRIETARY FREEWARE, NOT OPEN SOURCE.
+
+2. RESTRICTIONS
+   You may NOT:
+   (a) Reverse engineer, decompile, disassemble, decrypt, dump memory to extract
+       encrypted assets/models/gains, or otherwise attempt to derive source code
+       or underlying flight-control algorithms from the Software;
+   (b) Redistribute, resell, sublicense, rent, lease, host, or repackage the
+       Software (in whole or in part) without Licensor's prior written consent;
+   (c) Use the Software, its outputs, telemetry, or models for any commercial
+       purpose, paid training, B2B/enterprise deployment, or competing product;
+   (d) Remove or obscure any copyright, trademark, or proprietary notices.
+
+3. NOT FOR REAL-WORLD AVIATION -- NO SAFETY-OF-FLIGHT USE
+   THE SOFTWARE IS FOR HOME ENTERTAINMENT FLIGHT SIMULATION ONLY. IT IS NOT
+   CERTIFIED BY THE FAA, EASA, OR ANY AVIATION AUTHORITY, AND MUST NEVER BE USED
+   FOR REAL-WORLD NAVIGATION, FLIGHT PLANNING, AIRCRAFT CONTROL, OR SAFETY-OF-LIFE
+   APPLICATIONS.
+
+4. INTELLECTUAL PROPERTY OWNERSHIP
+   Licensor retains all right, title, and interest in and to the Software,
+   including all autonomy algorithms, control laws, tuned aircraft gains, neural
+   network weights, trademarks ("rird.ai", "Rird.Ai", "Autonomous Pilot"), and trade secrets.
+   All rights not expressly granted herein are reserved by Licensor.
+
+5. OPTIONAL THIRD-PARTY AI KEYS (BYOK) & PUBLIC WEB DATA
+   Core autonomous flight and web flight planning operate without any paid LLM
+   API key using public aviation data feeds. If you choose to configure an
+   optional third-party AI API key (e.g., DeepSeek, Google Gemini, OpenRouter,
+   or local Ollama), your use of those services is governed by their respective
+   terms and at your own expense.
+
+6. DISCLAIMER OF WARRANTIES & LIMITATION OF LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+   INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE SOFTWARE.

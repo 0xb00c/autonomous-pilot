@@ -1,0 +1,25 @@
+THIRD-PARTY SOFTWARE & DATA NOTICES
+AI Pilot (Freeware Edition) -- Rird.Ai
+
+1. SimConnect Bridge Base (`are-we-flying`)
+   Author: Pomax (https://github.com/Pomax/are-we-flying)
+   License: CC0-1.0 Universal (Public Domain Dedication)
+
+2. Public Aviation Data Feeds (accessed live over HTTPS; not bundled)
+   - NOAA / FAA Aviation Weather Center (aviationweather.gov): U.S. Government
+     public-domain METAR, TAF, airport, and navaid data.
+   - OurAirports (davidmegginson.github.io/ourairports-data): Public Domain.
+   - Open-Meteo Elevation API (open-meteo.com): Non-commercial freeware use
+     (verify commercial API license before paid redistribution).
+
+3. Map Tiles (loaded live by browser canvas in UI; not bundled)
+   - Esri World Dark Gray Canvas / World Imagery (ArcGIS Online).
+   - OpenTopoMap (CC-BY-SA 3.0; map data © OpenStreetMap contributors, SRTM).
+   NOTE FOR COMMERCIAL/PAID RELEASE: Review tile provider commercial terms and
+   rate limits before converting to paid payware.
+
+4. Python Standard Library & Compiled Extension Dependencies
+   - Python Software Foundation License (PSF-2.0)
+   - Cryptography (Apache-2.0 / BSD-3-Clause)
+   - NumPy / SciPy (BSD-3-Clause)
+   - PyTorch (BSD-3-Clause, runtime inference only if installed)
