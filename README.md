@@ -29,7 +29,7 @@ Get the latest release:
 
 **https://github.com/0xb00c/autonomous-pilot/releases/latest**
 
-File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (87.92 MB) · SHA-256: `f9e81b5f6b5956f48e6a52b47901afac1b3d3ed22400877faf271ba0fcb16f29` · Updated: `2026-12-24 16:18 UTC` · SHA-256: `f9e81b5f6b5956f48e6a52b47901afac1b3d3ed22400877faf271ba0fcb16f29` · Updated: `2026-12-24 16:18 UTC` · SHA-256: `f9e81b5f6b5956f48e6a52b47901afac1b3d3ed22400877faf271ba0fcb16f29` · Updated: `2026-12-24 16:18 UTC` · SHA-256: `f9e81b5f6b5956f48e6a52b47901afac1b3d3ed22400877faf271ba0fcb16f29` · Updated: `2026-12-24 16:18 UTC`
+File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (87.92 MB) · SHA-256: `79a8ee6013e662e7370141a05d117780ab091da6289cf92c360fa76db34a2a8e` · Updated: `2026-12-24 18:14 UTC` · SHA-256: `79a8ee6013e662e7370141a05d117780ab091da6289cf92c360fa76db34a2a8e` · Updated: `2026-12-24 18:14 UTC` · SHA-256: `79a8ee6013e662e7370141a05d117780ab091da6289cf92c360fa76db34a2a8e` · Updated: `2026-12-24 18:14 UTC` · SHA-256: `79a8ee6013e662e7370141a05d117780ab091da6289cf92c360fa76db34a2a8e` · Updated: `2026-12-24 18:14 UTC` · SHA-256: `79a8ee6013e662e7370141a05d117780ab091da6289cf92c360fa76db34a2a8e` · Updated: `2026-12-24 18:14 UTC`
 
 ### Quick start
 
