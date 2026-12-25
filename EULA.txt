@@ -1,4 +1,4 @@
-RIRD.AI -- AI PILOT (FREEWARE EDITION)
+RIRD.AI -- AUTONOMOUS PILOT (FREEWARE EDITION)
 https://rird.ai
 END-USER LICENSE AGREEMENT (EULA)
 Version 1.0 -- Proprietary Closed-Source Freeware
@@ -36,7 +36,7 @@ flight-control assets, models, and documentation (collectively, the "Software").
 4. INTELLECTUAL PROPERTY OWNERSHIP
    Licensor retains all right, title, and interest in and to the Software,
    including all autonomy algorithms, control laws, tuned aircraft gains, neural
-   network weights, trademarks ("rird.ai", "Rird.Ai", "AI Pilot", "Autonomous Pilot"), and trade secrets.
+   network weights, trademarks ("rird.ai", "Rird.Ai", "Autonomous Pilot"), and trade secrets.
    All rights not expressly granted herein are reserved by Licensor.
 
 5. PUBLIC DATA FEEDS & OPTIONAL THIRD-PARTY SERVICES
