@@ -1,4 +1,4 @@
-RIRD.AI -- AUTONOMOUS PILOT (FREEWARE EDITION)
+RIRD.AI -- AI PILOT (FREEWARE EDITION)
 https://rird.ai
 END-USER LICENSE AGREEMENT (EULA)
 Version 1.0 -- Proprietary Closed-Source Freeware
@@ -36,15 +36,14 @@ flight-control assets, models, and documentation (collectively, the "Software").
 4. INTELLECTUAL PROPERTY OWNERSHIP
    Licensor retains all right, title, and interest in and to the Software,
    including all autonomy algorithms, control laws, tuned aircraft gains, neural
-   network weights, trademarks ("rird.ai", "Rird.Ai", "Autonomous Pilot"), and trade secrets.
+   network weights, trademarks ("rird.ai", "Rird.Ai", "AI Pilot", "Autonomous Pilot"), and trade secrets.
    All rights not expressly granted herein are reserved by Licensor.
 
-5. OPTIONAL THIRD-PARTY AI KEYS (BYOK) & PUBLIC WEB DATA
-   Core autonomous flight and web flight planning operate without any paid LLM
-   API key using public aviation data feeds. If you choose to configure an
-   optional third-party AI API key (e.g., DeepSeek, Google Gemini, OpenRouter,
-   or local Ollama), your use of those services is governed by their respective
-   terms and at your own expense.
+5. PUBLIC DATA FEEDS & OPTIONAL THIRD-PARTY SERVICES
+   The Software retrieves public aviation data (weather, airports, runways,
+   terrain and map data) over the network from third-party public sources.
+   Any optional third-party service you choose to configure is governed by
+   that provider's own terms and is at your own expense.
 
 6. DISCLAIMER OF WARRANTIES & LIMITATION OF LIABILITY
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
@@ -53,4 +52,3 @@ flight-control assets, models, and documentation (collectively, the "Software").
 
 7. CONTACT
    Developer / Licensor: Rird.Ai (https://rird.ai)
-   Contact: roman@rird.ai

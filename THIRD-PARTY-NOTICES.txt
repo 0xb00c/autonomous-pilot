@@ -25,6 +25,3 @@ AI Pilot (Freeware Edition) -- Rird.Ai
    - Python Software Foundation License (PSF-2.0)
    - Cryptography (Apache-2.0 / BSD-3-Clause)
    - NumPy / SciPy (BSD-3-Clause)
-   - PyTorch (BSD-3-Clause, runtime inference only if installed)
-
-CONTACT: Rird.Ai (https://rird.ai) -- roman@rird.ai
