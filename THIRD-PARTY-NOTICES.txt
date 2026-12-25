@@ -1,5 +1,5 @@
 THIRD-PARTY SOFTWARE & DATA NOTICES
-AI Pilot (Freeware Edition) -- Rird.Ai
+AI Pilot (Freeware Edition)
 
 1. SimConnect Bridge Base (`are-we-flying`)
    Author: Pomax (https://github.com/Pomax/are-we-flying)

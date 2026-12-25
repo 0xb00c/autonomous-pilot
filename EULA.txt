@@ -1,12 +1,12 @@
-RIRD.AI -- AUTONOMOUS PILOT (FREEWARE EDITION)
-https://rird.ai
+AUTONOMOUS PILOT (FREEWARE EDITION)
+https://github.com/0xb00c/autonomous-pilot
 END-USER LICENSE AGREEMENT (EULA)
 Version 1.0 -- Proprietary Closed-Source Freeware
 
 IMPORTANT -- READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
 
 This End-User License Agreement ("Agreement") is a legal agreement between you
-("User") and Rird.Ai (https://rird.ai, "Licensor") governing your use of the
+("User") and the Autonomous Pilot developer (https://github.com/0xb00c/autonomous-pilot, "Licensor") governing your use of the
 Autonomous Pilot Freeware software package, compiled binaries, encrypted
 flight-control assets, models, and documentation (collectively, the "Software").
 
@@ -36,7 +36,7 @@ flight-control assets, models, and documentation (collectively, the "Software").
 4. INTELLECTUAL PROPERTY OWNERSHIP
    Licensor retains all right, title, and interest in and to the Software,
    including all autonomy algorithms, control laws, tuned aircraft gains, neural
-   network weights, trademarks ("rird.ai", "Rird.Ai", "Autonomous Pilot"), and trade secrets.
+   network weights, trademarks ("Autonomous Pilot"), and trade secrets.
    All rights not expressly granted herein are reserved by Licensor.
 
 5. PUBLIC DATA FEEDS & OPTIONAL THIRD-PARTY SERVICES
@@ -51,4 +51,4 @@ flight-control assets, models, and documentation (collectively, the "Software").
    INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THE SOFTWARE.
 
 7. CONTACT
-   Developer / Licensor: Rird.Ai (https://rird.ai)
+   Developer / Licensor: Autonomous Pilot (https://github.com/0xb00c/autonomous-pilot)
