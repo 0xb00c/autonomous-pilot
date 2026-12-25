@@ -3,8 +3,8 @@
 ### [⬇ Download Autonomous Pilot v1.0.0 for Windows x64](https://github.com/0xb00c/autonomous-pilot/releases/latest/download/Autonomous-Pilot-v1.0-win64.zip)
 
 File: `Autonomous-Pilot-v1.0-win64.zip` (88.02 MB)
-SHA-256: `4d43bbc903b28484a47ee912eac78ddc4fbd7ed104fada16be61be3cc68fb15f`
-Updated: `2026-12-25 02:32 UTC`
+SHA-256: `6ccacaf356399a01b247944399d682e02edcd0f29590ee32a909ff979b5f1819`
+Updated: `2026-12-25 02:42 UTC`
 
 Free gate-to-gate autonomous flight for Microsoft Flight Simulator 2024. Flight-tested on the iniBuilds A320neo V2 and Cessna Citation CJ4; other A320-family variants (default A320neo, A321neo, FlyByWire, Fenix) share the A320 profile but are not flight-tested. Windows 10/11, MSFS 2024 only. No installer, no account, no subscription: unzip, start MSFS 2024 with a flight loaded, run `Autonomous-Pilot-Freeware.exe`.
 
