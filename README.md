@@ -11,6 +11,7 @@ Autonomous Pilot connects to MSFS 2024 over SimConnect, reads live aircraft stat
 
 - **Supported aircraft:** Airbus A320 family (A320neo V2, A320neo, A321neo; incl. iniBuilds/FlyByWire/Fenix A320 variants) and Cessna Citation CJ4
 - **Support / contact:** roman@rird.ai (developer, Rird.Ai)
+- **Flight-tested on:** iniBuilds A320neo V2, default A320neo and Cessna Citation CJ4; FlyByWire / Fenix A320 variants share the A320 profile
 - **Worldwide coverage:** 40,800+ MSFS 2024 airports across all continents
 - **Zero setup:** unzip, start MSFS with the aircraft ready to fly, double-click `AI-Pilot-Freeware.exe`
 - **No AI key needed:** uses free public aviation feeds (weather, runways, terrain, OSM taxiways) plus the bundled airport database
@@ -30,7 +31,7 @@ Get the latest release:
 
 **https://github.com/0xb00c/autonomous-pilot/releases/latest**
 
-File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (87.92 MB) · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC` · SHA-256: `ece672faa02f0124d94abb75b0811c4776651ce23d3be5eb6704f98326c93887` · Updated: `2026-12-24 23:20 UTC`
+File: `RirdAi-AI-Pilot-Freeware-v1.0-win64.zip` (87.93 MB) · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC` · SHA-256: `db60b5ab7498b883c8d616f6ef3dcaf98ca307766e7f2cce66085d253416b5db` · Updated: `2026-12-25 00:30 UTC`
 
 ### Quick start
 

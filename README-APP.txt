@@ -5,6 +5,8 @@ Support / Contact  : roman@rird.ai  (developer, Rird.Ai)
 Autonomous Gate-to-Gate Flight for Microsoft Flight Simulator 2024
 Supported Aircraft : Airbus A320 family (A320neo V2, A320neo, A321neo; incl. iniBuilds/FlyByWire/Fenix
                      A320 variants) & Cessna Citation CJ4
+Flight-tested on   : iniBuilds A320neo V2, default A320neo, Cessna Citation CJ4; FlyByWire/Fenix
+                     A320 variants share the same A320 profile
 Worldwide Coverage : 40,800+ MSFS 2024 Airports Across All Continents
 
 NO PYTHON, NO NODE.JS, NO INSTALLER, AND NO API KEY REQUIRED!
